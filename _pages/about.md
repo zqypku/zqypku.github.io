@@ -34,7 +34,7 @@ announcements:
 #   limit: 3 # leave blank to include all the blog posts
 ---
 
-This is Ziqing Yang, a final-year Ph.D. student (expected early 2027) at [CISPA Helmholtz Center for Information Security](https://cispa.de/), co-advised by [Prof. Michael Backes](https://www.michaelbackes.org/en) and [Dr. Yang Zhang](https://yangzhangalmo.github.io/).
+This is Ziqing Yang, a final-year Ph.D. student (expected early 2027) at [CISPA Helmholtz Center for Information Security](https://cispa.de/), co-advised by [Prof. Michael Backes](https://www.michaelbackes.eu) and [Prof. Yang Zhang](https://yangzhangalmo.github.io/).
 My research focuses on the security and trustworthiness of foundation model ecosystems, with a particular interest in generative AI and agents.
 
 Before that, I completed a B.Sc. in Intelligence Science and Technology and a second major in Chinese Language and Literature (B.A.) at [Peking University](http://english.pku.edu.cn/).
