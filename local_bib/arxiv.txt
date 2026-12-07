@@ -4,3 +4,6 @@ Ziqing Yang and Zeyang Sha and Michael Backes and Yang Zhang$From Visual Prompt 
 Ziqing Yang and Michael Backes and Yang Zhang and Ahmed Salem$SOS! Soft Prompt Attack Against Open-Source Large Language Models$CoRR abs/2407.03160$2024$2407.03160$$$$$$N
 Yiting Qu and Ziqing Yang and Chi Cui and Ye Leng and Junjie Chu and Yang Zhang$EchoCoT: Extracting Hidden Chain-of-Thought from Large Reasoning Models$CoRR abs/2608.20055$2026$2608.20055$$https://github.com/TrustAIRLab/EchoCoT$https://yitingqu.github.io/EchoCoT-Viewer/$$Under Review$N
 Ziqing Yang and Yixin Wu and Michael Backes and Yang Zhang$Text-Aware, Vision-Blind: How Multimodal Image Editing Systems Handle Unsafe Inputs$CoRR abs/2611.26569$2026$2611.26569$$$$$Under Review$N
+Ziqing Yang and Kewei Cheng and Mingjie Li and Yixin Wu and Yang Zhang$LatentLens: Rethinking Latent Interface in Multi-Agent Systems$CoRR abs/2611.31582$2026$2611.31582$$$$$Under Review$N
+Yage Zhang and Yukun Jiang and Ziqing Yang and Yihan Ma and Xinyue Shen and Yang Zhang$Anti-AI in the Wild: From Toxic Discourse to Action$CoRR abs/2611.33254$2026$2611.33254$$$$$Under Review$N
+Tianze Chang and Ziqing Yang and Mingjie Li and Yang Zhang$Look Before You Jump In: A Closed-Loop Benchmark of Household Hazards for VLM Agents and VLAs$CoRR abs/2611.41406$2026$2611.41406$$https://github.com/TrustAIRLab/LBJ-Bench$$$Under Review$N
